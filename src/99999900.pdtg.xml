@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_PDTG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <HRS1000>
+    <HRS1000>
+     <OTYPE>TG</OTYPE>
+     <OBJID>99999900</OBJID>
+     <LANGU>E</LANGU>
+     <SHORT>ABAPGIT_TG</SHORT>
+     <STEXT>abapGit PDTG Test</STEXT>
+     <MC_SHORT>ABAPGIT_TG</MC_SHORT>
+     <MC_STEXT>ABAPGIT PDTG TEST</MC_STEXT>
+    </HRS1000>
+   </HRS1000>
+   <HRS1002>
+    <HRS1002>
+     <OTYPE>TG</OTYPE>
+     <OBJID>99999900</OBJID>
+     <LANGU>E</LANGU>
+     <SUBTY>0120</SUBTY>
+     <TABSEQNR>000001</TABSEQNR>
+     <TLINE>Test task group for abapGit.</TLINE>
+     <TFORMAT>*</TFORMAT>
+    </HRS1002>
+   </HRS1002>
+   <HRS1200>
+    <HRS1200>
+     <OTYPE>TG</OTYPE>
+     <OBJID>99999900</OBJID>
+     <RELAT>007</RELAT>
+     <RELOT>TS</RELOT>
+     <RELID>00008267</RELID>
+    </HRS1200>
+   </HRS1200>
+   <HRS1201>
+    <HRS1201>
+     <OTYPE>TG</OTYPE>
+     <OBJID>99999900</OBJID>
+    </HRS1201>
+   </HRS1201>
+   <HRSOBJECT>
+    <HRSOBJECT>
+     <OTYPE>TG</OTYPE>
+     <OBJID>99999900</OBJID>
+    </HRSOBJECT>
+   </HRSOBJECT>
+  </asx:values>
+ </asx:abap>
+</abapGit>
